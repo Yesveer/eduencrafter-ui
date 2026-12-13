@@ -10,6 +10,7 @@ import {
   LifeBuoy,
   Palette,
   Radio,
+  ScrollText,
   ServerCog,
   Settings,
 } from "lucide-react";
@@ -53,6 +54,7 @@ export const navGroups: { title: string; items: NavItem[] }[] = [
     title: "Platform",
     items: [
       { label: "Organization", href: "/organization", icon: Building2, anyPerm: ORG_PAGE_PERMS },
+      { label: "Logs", href: "/logs", icon: ScrollText, perm: "audit.view" },
       { label: "Portal Settings", href: "/portal-settings", icon: Globe2, perm: "super" },
       { label: "Global Settings", href: "/global-settings", icon: ServerCog, perm: "super" },
       { label: "LMS Settings", href: "/lms-settings", icon: Palette, perm: "org.settings" },
